@@ -1,0 +1,9 @@
+{
+    "database": {
+        "host": "localhost",
+        "password": "changeme"
+    },
+    "host": "localhost",
+    "port": "8080",
+    "cmd": "tshark -N nd -Tek -i - -e frame.number -e frame.protocols -e frame.time_epoch -e ip.proto -e ipv6.nxt -e udp.stream -e tcp.stream -e ip.src -e ipv6.src -e udp.srcport -e tcp.srcport -e ip.dst -e ipv6.dst -e udp.dstport -e tcp.dstport -e frame.cap_len -e ip.len -e tcp.len -e udp.length -e tcp.flags.syn -e tcp.flags.ack -e tcp.flags.fin -e tcp.flags.res -e http.host -e http.request.method -e http.content_type -e http.content_length -e tls.handshake.extensions_server_name -e dns.qry.name -e dns.count.queries -e dns.count.answers -e vlan.id -e vlan.etype | grep -v '_index'"
+}
